@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #f7fff7;
+    --color-muted: #1c1c1e;
+    --color-primary: #3dac78;
+    --color-grey: #808080;
+  }
+}
